@@ -1,0 +1,11 @@
+{
+  “title”: “Hyperspectral Tissue Classification”,
+  “upload_type”: “software”,
+  “creators”: [
+    { “name”: “Sellner, Jan” },
+    { “name”: “Seidlitz, Silvia” }
+    { “name”: “Maier-Hein, Lena” }
+  ],
+  “license”: “MIT”,
+  “grants”: [{ “id”: “10.13039/501100000780::101002198" }]
+}
