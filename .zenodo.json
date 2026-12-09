@@ -4,8 +4,12 @@
   "creators": [
     { "name": "Sellner, Jan" },
     { "name": "Seidlitz, Silvia" },
-    { "name": "Maier-Hein, Lena" }
   ],
+  "contributors": [
+    { "name": "Bender, Christoph" },
+    { "name": "Klütz, Vera" },
+    { "name": "Maier-Hein, Lena" }
+  ],  
   "license": "MIT",
   "grants": [{ "id": "10.13039/501100000780::101002198" }]
 }
